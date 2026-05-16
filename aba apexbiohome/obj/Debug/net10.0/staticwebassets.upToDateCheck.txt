@@ -1,0 +1,6 @@
+wwwroot\css\site.css
+wwwroot\js\main.js
+wwwroot\HTMLPage1.html
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\wwwroot\css\site.css
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\wwwroot\js\main.js
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\wwwroot\HTMLPage1.html

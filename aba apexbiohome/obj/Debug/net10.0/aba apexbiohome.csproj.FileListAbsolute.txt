@@ -1,0 +1,40 @@
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\bin\Debug\net10.0\aba apexbiohome.exe
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\bin\Debug\net10.0\aba apexbiohome.deps.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\bin\Debug\net10.0\aba apexbiohome.runtimeconfig.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\bin\Debug\net10.0\aba apexbiohome.dll
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\bin\Debug\net10.0\aba apexbiohome.pdb
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.AssemblyInfoInputs.cache
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.AssemblyInfo.cs
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.csproj.CoreCompileInputs.cache
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.dll
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\refint\aba apexbiohome.dll
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.pdb
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.genruntimeconfig.cache
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\ref\aba apexbiohome.dll
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\bin\Debug\net10.0\aba apexbiohome.staticwebassets.runtime.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\bin\Debug\net10.0\aba apexbiohome.staticwebassets.endpoints.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\scopedcss\bundle\aba apexbiohome.styles.css
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\compressed\idee6u81zm-{0}-hptfyqey65-hptfyqey65.gz
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\compressed\39zfddr9a8-{0}-yxy47v7hjf-yxy47v7hjf.gz
+C:\Users\nicolau\source\repos\aba apexbiohome\aba apexbiohome\obj\Debug\net10.0\compressed\n3vxfvpzxv-{0}-p6m7qj9tnk-p6m7qj9tnk.gz
+C:\Users\nicolau\Desktop\aba apexbiohome\caralho\aba apexbiohome\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\nicolau\Desktop\aba apexbiohome\caralho\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nicolau\Desktop\aba apexbiohome\caralho\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.AssemblyInfoInputs.cache
+C:\Users\nicolau\Desktop\aba apexbiohome\caralho\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.AssemblyInfo.cs
+C:\Users\nicolau\Desktop\aba apexbiohome\caralho\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.csproj.CoreCompileInputs.cache
+C:\Users\nicolau\Desktop\aba apexbiohome\caralho\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\nicolau\Desktop\aba apexbiohome\caralho\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.dll
+C:\Users\nicolau\Desktop\aba apexbiohome\caralho\aba apexbiohome\obj\Debug\net10.0\refint\aba apexbiohome.dll
+C:\Users\nicolau\Desktop\aba apexbiohome\caralho\aba apexbiohome\obj\Debug\net10.0\aba apexbiohome.pdb
